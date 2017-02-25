@@ -1,5 +1,6 @@
-<h2>Tiny2017_1GB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kb1BNOGpGaEN1c28/view?usp=sharing">下載</a></h2>
-<h2>Tiny2017_50MB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kX1oxYzVPVlhIM3c/view?usp=sharing">下載</a></h2>
+<h2>Tiny2017</h2>
+<p>1GB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kb1BNOGpGaEN1c28/view?usp=sharing">下載</a></p>
+<p>50MB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kX1oxYzVPVlhIM3c/view?usp=sharing">下載</a></p>
 <h2>使用環境設定</h2>
 <pre>
 git config --global http.proxy http://proxy.mde.tw:3128
