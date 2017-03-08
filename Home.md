@@ -1,5 +1,5 @@
 <h2>Tiny2017</h2>
-<p>1GB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kb1BNOGpGaEN1c28/view?usp=sharing">下載</a></p>
+<p>1GB.7z: <a https://drive.google.com/file/d/0B4Mag7sUlF3kRzNzX0FtVWkwRlU/view?usp=sharing">下載</a></p>
 <p>50MB.7z: <a href="https://drive.google.com/file/d/0B4Mag7sUlF3kX1oxYzVPVlhIM3c/view?usp=sharing">下載</a></p>
 <h2>使用環境設定</h2>
 <pre>
