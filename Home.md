@@ -15,7 +15,3 @@ git config --global user.name "40423226"</pre>
 <pre>git submodule update --init --recursive</pre>
 <p>更新子模組的資料,甚至更新子模組裡子模組的資料</p>
 <pre>git submodule foreach "(git checkout gh-pages; git pull)&"</pre>
-
-<pre>&lt;i>斜體&lt;/i></pre>
-<p><u>底線</u></p>
-<pre>&lt;u>底線&lt;/u></pre>
